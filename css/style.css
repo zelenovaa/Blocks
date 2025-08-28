@@ -4,16 +4,17 @@
 }
 
 .cell,
-.cell-wide {
-  vertical-align: top;
+.cell-wide,
+.wide-left,
+.half {
   font-size: 22px;
   outline: 1px solid black;
-  box-sizing: border-box;
 }
 
 /* --- inline-block --- */
-
-.inline .subcontainer {
+.inline .subcontainer,
+.wide-bottom,
+.wide-right {
   font-size: 0;
 }
 
@@ -34,84 +35,66 @@
   float: left;
 }
 
-/* Синие блоки */
+/* flex */
+.flex .blue,
+.flex .pink,
+.flex .green,
+.flex .wide-bottom {
+  display: flex;
+}
+
+/* BLUE */
+
 .blue {
   background: #5ca19a;
 }
 
-.blue > .cell {
-  width: 400px;
+.blue > .cell,
+.green > .cell {
   height: 400px;
 }
 
-/* Розовые блоки */
+/* PINK */
+
 .pink {
   background: #fcb2a0;
 }
 
-.pink>.cell {
+.pink>.cell,
+.blue>.cell,
+.row-small,
+.green > .cell,
+.wide-left,
+.wide-right,
+.half {
   width: 400px;
 }
 
-.pink>.cell:first-child {
+.pink>.cell:first-child,
+.row-item,
+.cell-wide {
   width: 800px;
 }
 
-.row-item {
-  width: 800px;
+.row-item,
+.wide-top,
+.wide-left,
+.wide-right{
   height: 200px;
   outline: 1px solid black;
 }
 
 .row-small {
-  width: 400px;
   height: 133.33px;
   outline: 1px solid black;
 }
 
-/* Зелёные блоки */
+/* GREEN */
+
 .green {
   background: #38755b;
 }
 
-.green > .cell {
-  width: 400px;
-  height: 400px;
-}
-
-.cell-wide {
-  width: 800px;
-}
-
-.wide-top {
-  width: 800px;
-  height: 200px;
-  outline: 1px solid black;
-}
-
-.wide-bottom {
-  width: 800px;
-  height: 200px;
-  font-size: 0;
-}
-
-.wide-left {
-  width: 400px;
-  height: 200px;
-  font-size: 22px;
-  outline: 1px solid black;
-}
-
-.wide-right {
-  width: 400px;
-  height: 200px;
-  font-size: 0;
-  outline: 1px solid black;
-}
-
 .half {
-  width: 400px;
   height: 100px;
-  font-size: 22px;
-  outline: 1px solid black;
 }
